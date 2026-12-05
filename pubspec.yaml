@@ -1,0 +1,35 @@
+name: silent_sos_app
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  sqflite: ^2.3.0
+  path: ^1.9.0
+  geolocator: ^10.1.0
+  permission_handler: ^11.3.0
+  audioplayers: ^5.2.1
+  path_provider: ^2.1.2
+  shared_preferences: ^2.2.2
+
+  # Versi record terkini untuk hilangkan ralat record_linux
+  record: ^6.2.0
+
+  # Enjin Utama Silent SOS
+  telephony: ^0.2.0
+  battery_plus: ^5.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
