@@ -1,12 +1,12 @@
 # Silent-sos-offline-emergency-FYP-PROJECT-
 
-
 > **Final Year Project (FYP)** | Bachelor of Science with Honours (Information Technology), Universiti Utara Malaysia (UUM)  
 
 
 ## Overview
 **Silent SOS** is an offline-first personal safety Android application disguised as a fully functional standard calculator. Engineered with **Flutter** and **native Android Kotlin**, it operates with **zero mobile internet connectivity**—silently capturing GPS coordinates, recording ambient audio evidence, and broadcasting automated SMS alerts during high-risk situations.
 
+---
 
 ## Core Features & Code Architecture
 
@@ -17,7 +17,7 @@ Functions identically to a real arithmetic calculator (`+`, `-`, `x`, `/`) to av
 - **`000=` (Duress Protocol)**: Executes the full emergency broadcast with **zero on-screen alerts or snackbars**, preventing detection if the user is forced to unlock their phone.
 > **Code Responsible:** `lib/main.dart` — `_evaluateExpression()` (standard math via RegExp), `_onBtnPressed()` (PIN interception), and `_triggerSOSToSpecificContact()`.
 
-
+---
 
 ### 2. Continuous 5-Cycle GPS Tracking & Multi-Tier Fallback
 - **Automated Interval Tracking**: Once triggered, dispatches **5 consecutive SMS location updates** at **2-minute intervals** (`Loc 1/5` to `Loc 5/5`) so responders can track real-time movement.
